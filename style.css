@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: "Quantico", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+header {
+  background: rgba(39, 44, 61, 1);
+  position: sticky;
+  top: 0;
+  right: 0;
+  left: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.menu_list_link {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+}
+
+input {
+  background: rgba(64, 72, 100, 1);
+  border-style: none;
+  color: white;
+}
+
+.search {
+  background: rgba(64, 72, 100, 1);
+  width: 241px;
+  height: 30px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.language {
+  width: 165px;
+  height: 30px;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 5px;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+}
+
+option {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.header_navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.menu {
+  width: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.left_side {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 500px;
+}
+
+.menu_list_link:focus {
+  color: rgba(255, 156, 40, 1);
+  cursor: pointer;
+}
+
+.sect_1 {
+  background-image: url("./Bg.svg");
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.major_updates {
+  padding: 20px;
+}
+
+.major_title {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.sect_2 {
+  background: rgb(0, 3, 12);
+}
+
+.major_images {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sect_3 {
+  background: rgba(27, 30, 39, 1);
+  position: relative;
+  padding: 20px;
+}
+
+.first_title {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.first_poragraph {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-left: 20px;
+  line-height: 20px;
+}
+
+.textbar {
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.first_championship {
+  width: 740px;
+  height: 298px;
+  margin: 100px auto;
+  margin-bottom: 200px;
+}
+
+.second_title {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.second_championship {
+  width: 740px;
+  height: 298px;
+  margin: 100px auto;
+}
+
+footer {
+  background: rgba(39, 44, 61, 1);
+  padding: 20px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.second_poragraph {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  line-height: 20px;
+  margin-left: 20px;
+}
